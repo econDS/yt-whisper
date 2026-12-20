@@ -9,7 +9,7 @@ description = "Transcribe local audio and YouTube videos with Whisper"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
-dependencies = ["openai-whisper==20250625", "yt-dlp[default]>=2026.8.19,<2027"]
+dependencies = ["openai-whisper==20250625", "yt-dlp[default]>=2026.8.19,<2027", "certifi>=2026.10.19"]
 
 [project.optional-dependencies]
 ui = ["gradio>=6.27,<7"]
